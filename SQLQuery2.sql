@@ -2,7 +2,7 @@
 CREATE DATABASE MusicHubTarde;
 GO
 
-USE MusicHub2DT;
+USE MusicHubTarde;
 GO
 
 -- 1. Tabela Usuario
