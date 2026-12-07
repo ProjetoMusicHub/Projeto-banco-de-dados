@@ -1,5 +1,5 @@
 -- Criação da Base de Dados
-CREATE DATABASE MusicHub2DT;
+CREATE DATABASE MusicHubTarde;
 GO
 
 USE MusicHub2DT;
