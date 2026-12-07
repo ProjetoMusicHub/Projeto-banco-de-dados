@@ -1,4 +1,4 @@
--- Criação da Base de Dados
+-- CriaÃ§Ã£o da Base de Dados
 CREATE DATABASE MusicHub2DT;
 GO
 
@@ -42,6 +42,7 @@ CREATE TABLE Artista (
     IdArtista INT PRIMARY KEY,
     Nome VARCHAR(120) NOT NULL,
     Descricao VARCHAR(500) NULL,
+    CaminhoFoto VARCHAR(255) NULL,
     CONSTRAINT FK_Artista_Ouvinte FOREIGN KEY (IdArtista) REFERENCES Ouvinte(IdOuvinte)
 );
 GO
@@ -54,6 +55,7 @@ CREATE TABLE Album (
     Titulo VARCHAR(120) NOT NULL,
     DataLancamento DATE NULL,
     Genero VARCHAR(50) NULL,
+    CaminhoFoto VARCHAR(255) NULL,
     CONSTRAINT FK_Album_Artista FOREIGN KEY (IdArtista) REFERENCES Artista(IdArtista)
 );
 GO
@@ -92,6 +94,7 @@ CREATE TABLE Playlist (
     IdPlaylist INT IDENTITY(1,1) PRIMARY KEY,
     IdUsuario INT NOT NULL,
     IdMusica INT NULL,
+    CaminhoFoto VARCHAR(255) NULL,
     DataCriacao DATETIME NOT NULL DEFAULT GETDATE(),
     CONSTRAINT FK_Playlist_Ouvinte FOREIGN KEY (IdUsuario) REFERENCES Ouvinte(IdOuvinte),
     CONSTRAINT FK_Playlist_Musica FOREIGN KEY (IdMusica) REFERENCES Musica(IdMusica)
