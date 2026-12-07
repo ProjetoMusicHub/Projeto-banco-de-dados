@@ -140,3 +140,20 @@ CREATE TABLE Historico (
     CONSTRAINT FK_Historico_Musica FOREIGN KEY (IdMusica) REFERENCES Musica(IdMusica)
 );
 GO
+
+CREATE TABLE ArtistaSeguido (
+    IdUsuario INT NOT NULL,
+    IdArtista INT NOT NULL,
+
+    PRIMARY KEY (IdUsuario, IdArtista),
+
+    CONSTRAINT FK_ArtistaSeguido_Ouvinte
+        FOREIGN KEY (IdUsuario)
+        REFERENCES Ouvinte(IdOuvinte),
+
+    CONSTRAINT FK_ArtistaSeguido_Artista
+        FOREIGN KEY (IdArtista)
+        REFERENCES Artista(IdArtista)
+);
+GO
+
