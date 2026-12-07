@@ -94,6 +94,7 @@ CREATE TABLE Playlist (
     IdPlaylist INT IDENTITY(1,1) PRIMARY KEY,
     IdUsuario INT NOT NULL,
     IdMusica INT NULL,
+    Nome VARCHAR(120) NOT NULL,
     CaminhoFoto VARCHAR(255) NULL,
     DataCriacao DATETIME NOT NULL DEFAULT GETDATE(),
     CONSTRAINT FK_Playlist_Ouvinte FOREIGN KEY (IdUsuario) REFERENCES Ouvinte(IdOuvinte),
