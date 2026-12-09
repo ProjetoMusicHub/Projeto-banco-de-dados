@@ -308,3 +308,42 @@ INSERT INTO ArtistaSeguido (IdUsuario, IdArtista) VALUES
 (2, 32), -- Marília Mendonça
 (2, 33); -- Orochi
 GO
+
+-- =====================================================================
+-- 14. ALTERANDO O CAMINHO FOTO DOS USUARIOS
+-- =====================================================================
+
+UPDATE Usuario SET CaminhoFoto = '/imgs/Icone perfil.svg' WHERE IdUsuario = 1; -- Administrador MusicHub
+UPDATE Usuario SET CaminhoFoto = '/imgs/pantera.jpg' WHERE IdUsuario = 6; -- Pantera
+UPDATE Usuario SET CaminhoFoto = '/imgs/linkin_park.jpg' WHERE IdUsuario = 7; -- Linkin Park
+UPDATE Usuario SET CaminhoFoto = '/imgs/avenged.jpg' WHERE IdUsuario = 8; -- Avenged Sevenfold
+UPDATE Usuario SET CaminhoFoto = '/imgs/iron_maiden.jpg' WHERE IdUsuario = 9; -- Iron Maiden
+UPDATE Usuario SET CaminhoFoto = '/imgs/metallica.jpg' WHERE IdUsuario = 10; -- Metallica
+UPDATE Usuario SET CaminhoFoto = '/imgs/ozzy.jpg' WHERE IdUsuario = 11; -- Ozzy Ousborne
+UPDATE Usuario SET CaminhoFoto = '/imgs/raca_negra.jpg' WHERE IdUsuario = 12; -- Raça negra
+UPDATE Usuario SET CaminhoFoto = '/imgs/revelacao.jpg' WHERE IdUsuario = 13; -- Grupo revelação
+UPDATE Usuario SET CaminhoFoto = '/imgs/fundo_de_quintal.jpg' WHERE IdUsuario = 14; -- Fundo de quintal
+UPDATE Usuario SET CaminhoFoto = '/imgs/xande.jpg' WHERE IdUsuario = 15; -- Xande de pilares
+UPDATE Usuario SET CaminhoFoto = '/imgs/mc_ig.jpg' WHERE IdUsuario = 16; -- MC IG
+UPDATE Usuario SET CaminhoFoto = '/imgs/mc_ryan_sp.jpg' WHERE IdUsuario = 17; -- MC Ryan SP
+UPDATE Usuario SET CaminhoFoto = '/imgs/mc_negao.jpg' WHERE IdUsuario = 18; -- MC negão original
+UPDATE Usuario SET CaminhoFoto = '/imgs/mc_meno_k.jpg' WHERE IdUsuario = 19; -- MC meno K
+UPDATE Usuario SET CaminhoFoto = '/imgs/drake.jpg' WHERE IdUsuario = 20; -- Drake
+UPDATE Usuario SET CaminhoFoto = '/imgs/mj.jpg' WHERE IdUsuario = 21; -- Michael Jackson
+UPDATE Usuario SET CaminhoFoto = '/imgs/deftones.jpg' WHERE IdUsuario = 22; -- Deftones
+UPDATE Usuario SET CaminhoFoto = '/imgs/tyler.jpg' WHERE IdUsuario = 23; -- Tyler, The Creator
+UPDATE Usuario SET CaminhoFoto = '/imgs/preta_gil.jpg' WHERE IdUsuario = 24; -- Preta Gil
+UPDATE Usuario SET CaminhoFoto = '/imgs/toquinho.jpg' WHERE IdUsuario = 25; -- Toquinho
+UPDATE Usuario SET CaminhoFoto = '/imgs/rolling_stones.jpg' WHERE IdUsuario = 26; -- The Rolling Stones
+UPDATE Usuario SET CaminhoFoto = '/imgs/coldplay.jpg' WHERE IdUsuario = 27; -- Coldplay
+UPDATE Usuario SET CaminhoFoto = '/imgs/MC_Livinho.png' WHERE IdUsuario = 28; -- MC Livinho
+UPDATE Usuario SET CaminhoFoto = '/imgs/menos_e_mais.jpg' WHERE IdUsuario = 29; -- Menos é Mais
+UPDATE Usuario SET CaminhoFoto = '/imgs/Bon_Jovi.png' WHERE IdUsuario = 30; -- Bon jovi
+UPDATE Usuario SET CaminhoFoto = '/imgs/BTS.png' WHERE IdUsuario = 31; -- BTS
+UPDATE Usuario SET CaminhoFoto = '/imgs/Marilia_Mendonca.png' WHERE IdUsuario = 32; -- Marília Mendonça
+UPDATE Usuario SET CaminhoFoto = '/imgs/orochi.jpg' WHERE IdUsuario = 33; -- Orochi
+UPDATE Usuario SET CaminhoFoto = '/imgs/pericles.jpg' WHERE IdUsuario = 34; -- Péricles
+UPDATE Usuario SET CaminhoFoto = '/imgs/henrique_juliano.jpg' WHERE IdUsuario = 35; -- Henrique & Juliano
+UPDATE Usuario SET CaminhoFoto = '/imgs/panda.jpg' WHERE IdUsuario = 36; -- Panda
+UPDATE Usuario SET CaminhoFoto = '/imgs/mc_jacare.jpg' WHERE IdUsuario = 37; -- Mc Jacaré
+
