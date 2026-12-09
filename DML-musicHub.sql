@@ -347,3 +347,16 @@ UPDATE Usuario SET CaminhoFoto = '/imgs/henrique_juliano.jpg' WHERE IdUsuario = 
 UPDATE Usuario SET CaminhoFoto = '/imgs/panda.jpg' WHERE IdUsuario = 36; -- Panda
 UPDATE Usuario SET CaminhoFoto = '/imgs/mc_jacare.jpg' WHERE IdUsuario = 37; -- Mc Jacaré
 
+
+-- =====================================================================
+-- 15. ALTERANDO O CAMINHO FOTO DOS ALBUNS E ARTISTAS
+-- =====================================================================
+
+UPDATE Album
+SET CaminhoFoto = REPLACE(CaminhoFoto, '/img/albuns/', '/imgs/albuns/')
+WHERE CaminhoFoto LIKE '/img/albuns/%';
+
+
+UPDATE Artista
+SET CaminhoFoto = REPLACE(CaminhoFoto, '/img/artistas/', '/imgs/artistas/')
+WHERE CaminhoFoto LIKE '/img/artistas/%';
