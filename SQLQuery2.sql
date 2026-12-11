@@ -158,3 +158,13 @@ CREATE TABLE ArtistaSeguido (
 );
 GO
 
+CREATE TABLE BuscaRecente (
+    IdBuscaRecente INT IDENTITY(1,1) PRIMARY KEY,
+    IdUsuario INT NOT NULL,
+    IdMusica INT NOT NULL,
+    DataBusca DATETIME NOT NULL DEFAULT GETDATE(),
+    CONSTRAINT FK_BuscaRecente_Usuario FOREIGN KEY (IdUsuario) REFERENCES Usuario(IdUsuario),
+    CONSTRAINT FK_BuscaRecente_Musica FOREIGN KEY (IdMusica) REFERENCES Musica(IdMusica)
+);
+GO
+
