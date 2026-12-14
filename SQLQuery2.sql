@@ -166,5 +166,9 @@ CREATE TABLE BuscaRecente (
     CONSTRAINT FK_BuscaRecente_Usuario FOREIGN KEY (IdUsuario) REFERENCES Usuario(IdUsuario),
     CONSTRAINT FK_BuscaRecente_Musica FOREIGN KEY (IdMusica) REFERENCES Musica(IdMusica)
 );
-GO
-
+ALTER TABLE Musica ADD
+    Bpm INT NULL,
+    CaminhoAudio NVARCHAR(255) NULL,
+    CaminhoCapa NVARCHAR(255) NULL,
+    Descricao NVARCHAR(MAX) NULL,
+    Genero NVARCHAR(100) NULL;
